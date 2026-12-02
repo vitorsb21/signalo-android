@@ -15,8 +15,8 @@ android {
         applicationId = "io.github.vitorsb21.signalo"
         minSdk = 26          // Android 8
         targetSdk = 35
-        versionCode = 13
-        versionName = "1.0"
+        versionCode = 14
+        versionName = "1.0.1"
     }
     // Chave de assinatura: fica em assinatura/ (fora do git). Sem ela o Android não deixa atualizar o app
     // por cima da versão instalada, então guarde uma cópia em lugar seguro.

@@ -51,7 +51,7 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             val escuro = isSystemInDarkTheme()
-            MaterialTheme(colorScheme = if (escuro) darkColorScheme() else lightColorScheme()) {
+            MaterialTheme(colorScheme = if (escuro) temaEscuro else temaClaro) {
                 Signalo()
             }
         }

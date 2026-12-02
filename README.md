@@ -19,7 +19,7 @@
   <img src="docs/rooms.png" width="230" alt="Rooms tab">
 </p>
 
-<p align="center"><sub>Screenshots in Portuguese. The app is in English and Brazilian Portuguese and follows your phone's language.</sub></p>
+<p align="center"><sub>In English and Brazilian Portuguese, following your phone's language.</sub></p>
 
 ## Features
 

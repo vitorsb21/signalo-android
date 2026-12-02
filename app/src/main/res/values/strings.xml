@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Textos em inglês. A versão em português do Brasil fica em values-pt-rBR/strings.xml (mesmos nomes). -->
+<resources>
+    <string name="conectado">Connected to Wi‑Fi</string>
+    <string name="sem_wifi">No Wi‑Fi</string>
+    <string name="sem_wifi_frase">This phone isn\'t connected to a Wi‑Fi network.</string>
+
+    <string name="q1">Excellent</string>
+    <string name="q1_frase">Strong signal. Anything works: 4K video, calls, gaming.</string>
+    <string name="q2">Good</string>
+    <string name="q2_frase">Solid signal. Video and calls run smoothly.</string>
+    <string name="q3">Fair</string>
+    <string name="q3_frase">Fine for most things, but it\'s starting to fade.</string>
+    <string name="q4">Weak</string>
+    <string name="q4_frase">Video calls may stutter. Move closer to the router.</string>
+    <string name="q5">Very weak</string>
+    <string name="q5_frase">You\'re almost out of the router\'s range.</string>
+
+    <string name="c_velocidade">Link speed</string>
+    <string name="c_velocidade_frase">How fast your phone and router can talk right now</string>
+    <string name="c_tipo">Wi‑Fi type</string>
+    <string name="ger_antigo">Older</string>
+    <string name="ger_nao_informado">Not reported by this phone</string>
+    <string name="c_banda">Band</string>
+    <string name="banda_longe">Reaches farther, but slower</string>
+    <string name="banda_rapida">Faster, but shorter range</string>
+    <string name="c_canal">Channel</string>
+    <string name="c_canal_frase">The \"lane\" your router is using</string>
+
+    <string name="grafico">Signal · last 5 minutes</string>
+    <string name="f_perfeito">perfect</string>
+    <string name="f_excelente">excellent</string>
+    <string name="f_bom">good</string>
+    <string name="f_fraco">weak</string>
+    <string name="f_ruim">poor</string>
+
+    <string name="conexao">Connection</string>
+    <string name="ping_modem">Router response</string>
+    <string name="ping_internet">Internet response</string>
+    <string name="modem_nao_achado">Router not found</string>
+    <string name="celular_modem">Phone ↔ router (%1$s)</string>
+    <string name="celular_internet">Phone ↔ the internet</string>
+    <string name="perda_oscilacao">Lost: %1$d%%\nWobble: %2$s</string>
+    <string name="pm1">Instant</string>
+    <string name="pm2">Quick</string>
+    <string name="pm3">Slow</string>
+    <string name="pm4">Very slow</string>
+    <string name="pm0">No reply</string>
+    <string name="pi1">Fast</string>
+    <string name="pi2">Good</string>
+    <string name="pi3">Sluggish</string>
+    <string name="pi4">Laggy</string>
+    <string name="pi0">Offline</string>
+
+    <string name="vel_titulo">Internet speed</string>
+    <string name="vel_testar">Run test</string>
+    <string name="vel_testando">Testing…</string>
+    <string name="vel_de_novo">Test again</string>
+    <string name="vel_parado">Takes about 15 seconds. Uses more data on fast connections.</string>
+    <string name="vel_baixando">Measuring download…</string>
+    <string name="vel_enviando">Measuring upload…</string>
+    <string name="v1">Blazing. Multiple 4K streams and big downloads at once.</string>
+    <string name="v2">Fast. 4K video and calls for the whole house.</string>
+    <string name="v3">Good. HD video and calls work fine.</string>
+    <string name="v4">Basic. One HD video at a time; calls may struggle.</string>
+    <string name="v5">Slow. Even video calls will have trouble.</string>
+    <string name="erro_wifi">Connect to Wi‑Fi to run the test.</string>
+    <string name="erro_servidor">Couldn\'t reach the test server. Check your internet and try again.</string>
+
+    <!-- Abas e Alcance -->
+    <string name="aba_ao_vivo">Live</string>
+    <string name="aba_alcance">Range</string>
+    <string name="voce_esta">You\'re about</string>
+    <string name="do_modem">from your router (in a straight line). Each wall makes it look farther than it is.</string>
+    <string name="metros">Meters</string>
+    <string name="pes">Feet</string>
+    <string name="alcance_titulo">Router range</string>
+    <string name="z1">Excellent</string>
+    <string name="z2">Good</string>
+    <string name="z3">Weak</string>
+    <string name="z4">Edge</string>
+    <string name="ate">up to %1$s</string>
+    <string name="r1">You\'re well inside the strong zone. Good signal covers roughly %1$s around the router.</string>
+    <string name="r2">You\'re comfortably in range. Good signal reaches about %1$s from the router.</string>
+    <string name="r3">You\'re getting toward the edge. Past ~%1$s things start to slow down.</string>
+    <string name="r4">You\'re near the edge of the range. Moving closer, or adding a mesh/extender, would help.</string>
+    <string name="dica_24">On 2.4 GHz this router would reach about %1$s with good signal, but slower.</string>
+    <string name="calibrado">Calibrated for this network ✓</string>
+    <string name="quer_precisao">Want a more accurate distance?</string>
+    <string name="calibrar_frase">Stand about %1$s from the router and tap the button. Signalo will learn how strong your router is.</string>
+    <string name="botao_calibrar">I\'m by the router</string>
+    <string name="zerar">Reset</string>
+    <string name="voce_marca">You</string>
+    <string name="aviso_perto">The signal is too strong: your phone seems to be almost touching the router. Step back to about %1$s and tap again.</string>
+    <!-- Privacidade, nome da rede e café -->
+    <string name="priv_titulo">Your privacy</string>
+    <string name="priv_sub">Signalo works entirely on your phone.</string>
+    <string name="priv_local_t">Why Location permission?</string>
+    <string name="priv_local">Android only shows your Wi‑Fi network\'s name, and the networks around you, to apps with this permission. Signalo only counts your neighbors\' networks: it never shows or stores their names. It never reads or stores where you are. If you don\'t allow it, everything else still works.</string>
+    <string name="priv_dist_t">How distance is measured</string>
+    <string name="priv_dist">Distance to your router and its range are estimated only from Wi‑Fi signal strength. No GPS involved.</string>
+    <string name="priv_dados_t">Your data stays here</string>
+    <string name="priv_dados">Your measurements and settings are saved only on this phone. No account, no tracking, nothing is shared or uploaded.</string>
+    <string name="priv_net_t">The only internet use</string>
+    <string name="priv_net">A small check to 1.1.1.1 to time your connection, and the speed test, which runs only when you tap it.</string>
+    <string name="continuar">Continue</string>
+    <string name="privacidade">Privacy</string>
+    <string name="dica_permissao">To show the network name, allow precise Location in Settings › Apps › Signalo › Permissions. Tap here.</string>
+    <string name="dica_local_desligada">To show the network name, turn on Location on your phone.</string>
+    <string name="cafe">Enjoying Signalo? Buy me a coffee ☕</string>
+    <string name="rede_titulo">Wi‑Fi network</string>
+    <string name="rede_oculta">Name hidden by Android</string>
+    <!-- Canais vizinhos -->
+    <string name="aba_vizinhos">Neighbors</string>
+    <string name="viz_titulo">Neighbor channels</string>
+    <plurals name="viz_sub">
+        <item quantity="one">%1$s network · %2$d network around you</item>
+        <item quantity="other">%1$s network · %2$d networks around you</item>
+    </plurals>
+    <string name="viz_sem_permissao">To see the networks around you, Android asks for precise Location. Signalo only counts them: it never shows or stores their names.</string>
+    <string name="viz_local_desligada">Turn on your phone\'s Location to look for the networks around you.</string>
+    <string name="viz_permitir">Allow</string>
+    <string name="viz_ligar_local">Turn on Location</string>
+    <string name="viz_perto">very close</string>
+    <string name="viz_medio">medium</string>
+    <string name="viz_longe">far</string>
+    <string name="viz_sua_rede">Your network</string>
+    <plurals name="viz_no_seu">
+        <item quantity="one">on your channel (%d)</item>
+        <item quantity="other">on your channel (%d)</item>
+    </plurals>
+    <plurals name="viz_outro">
+        <item quantity="one">other channel (%d)</item>
+        <item quantity="other">other channels (%d)</item>
+    </plurals>
+    <string name="viz_toque">Tap a dot to see its channel.</string>
+    <string name="viz_detalhe">Neighbor network · channel %1$d · %2$d dBm · %3$s. %4$s</string>
+    <string name="viz_divide">It shares the air with your network.</string>
+    <string name="viz_nao_divide">It\'s on another channel, so it doesn\'t get in the way.</string>
+    <string name="viz_antes_depois">Before and after</string>
+    <plurals name="viz_antes">
+        <item quantity="one">Before: channel %1$d, %2$d neighbor sharing it</item>
+        <item quantity="other">Before: channel %1$d, %2$d neighbors sharing it</item>
+    </plurals>
+    <plurals name="viz_agora">
+        <item quantity="one">Now: channel %1$d, %2$d neighbor sharing it</item>
+        <item quantity="other">Now: channel %1$d, %2$d neighbors sharing it</item>
+    </plurals>
+    <string name="viz_livre">Your channel is clear</string>
+    <string name="viz_livre_frase">No network nearby is using channel %1$d.</string>
+    <plurals name="viz_perto_titulo">
+        <item quantity="one">%d neighbor very close on your channel</item>
+        <item quantity="other">%d neighbors very close on your channel</item>
+    </plurals>
+    <string name="viz_perto_frase">They compete for the air with your router and can make your internet slower.</string>
+    <plurals name="viz_longe_titulo">
+        <item quantity="one">%d network shares your channel</item>
+        <item quantity="other">%d networks share your channel</item>
+    </plurals>
+    <string name="viz_sugere">Channel %1$d is much clearer.</string>
+    <string name="viz_sem_melhor">The other channels aren\'t any better, so you can leave it as it is.</string>
+    <string name="viz_por_canal">By channel</string>
+    <plurals name="viz_redes">
+        <item quantity="one">%d network</item>
+        <item quantity="other">%d networks</item>
+    </plurals>
+    <string name="viz_mais_livre">clearest</string>
+    <string name="viz_o_seu">yours</string>
+    <string name="vazio">" "</string>
+    <string name="viz_como_mudar">How to change it?</string>
+    <string name="viz_procurar">Search again</string>
+    <string name="viz_procurando">Looking for networks around you…</string>
+    <string name="viz_esperar">Android limits how often apps can search. Wait a little and try again.</string>
+    <string name="viz_agora">Last search: just now</string>
+    <string name="viz_ha_seg">Last search: %1$d s ago</string>
+    <string name="viz_ha_min">Last search: %1$d min ago</string>
+    <string name="viz_como_titulo">Changing your router\'s channel</string>
+    <string name="viz_passo1">1. Open your router\'s page (button below). It asks for the user and password on the label under the router.</string>
+    <string name="viz_passo2">2. Find the Wi‑Fi settings (sometimes called Wireless).</string>
+    <string name="viz_passo3">3. Change Channel from Auto to %1$d and save.</string>
+    <string name="viz_passo3_livre">3. Change Channel from Auto to the clearest one and save.</string>
+    <string name="viz_passo4">4. The Wi‑Fi drops for a few seconds. Then come back and tap Search again to see the before and after.</string>
+    <string name="viz_abrir_modem">Open router page</string>
+    <string name="viz_fechar">Close</string>
+    <plurals name="viz_longe_frase">
+        <item quantity="one">But it\'s far away, so it barely gets in the way.</item>
+        <item quantity="other">But they\'re far away, so they barely get in the way.</item>
+    </plurals>
+    <string name="viz_redes_0">no networks</string>
+    <string name="viz_sub_0">%1$s network · no networks around you</string>
+    <string name="viz_antes_0">Before: channel %1$d, no neighbors sharing it</string>
+    <string name="viz_agora_0">Now: channel %1$d, no neighbors sharing it</string>
+    <string name="viz_o_que_e">What is this?</string>
+    <string name="viz_exp_titulo">What are neighbor channels?</string>
+    <string name="viz_exp1_t">Your Wi‑Fi uses a lane</string>
+    <string name="viz_exp1">Your router talks to your phone through the air, on a kind of lane called a channel.</string>
+    <string name="viz_exp2_t">Your neighbors use lanes too</string>
+    <string name="viz_exp2">When several routers share the same lane, it\'s like many people talking at once in the same room: everyone has to wait their turn, and the internet gets slower.</string>
+    <string name="viz_exp3_t">What the dots mean</string>
+    <string name="viz_exp3">Each dot is a network nearby. Red dots share your lane. The closer to the middle, the stronger that neighbor\'s signal, and the more it gets in the way.</string>
+    <string name="viz_exp4_t">What you can do</string>
+    <string name="viz_exp4">If your lane is crowded, Signalo shows you a clearer one and how to switch to it on your router. It never changes anything by itself.</string>
+    <string name="viz_exp5_t">Your neighbors\' privacy</string>
+    <string name="viz_exp5">Signalo only counts the networks around you. It never shows or saves their names.</string>
+    <string name="viz_entendi">Got it</string>
+    <plurals name="viz_sub2">
+        <item quantity="one">%d network around you</item>
+        <item quantity="other">%d networks around you</item>
+    </plurals>
+    <string name="viz_sub2_0">No networks around you</string>
+    <string name="viz_v_livre">Your channel is all yours</string>
+    <string name="viz_v_ok">You\'re fine</string>
+    <string name="viz_v_cheio">Your channel is crowded</string>
+    <string name="viz_v_ocupado">Your channel is busy</string>
+    <plurals name="viz_v_ok_frase">
+        <item quantity="one">%1$d neighbor also uses channel %2$d, but it\'s far away. No need to change anything.</item>
+        <item quantity="other">%1$d neighbors also use channel %2$d, but they\'re far away. No need to change anything.</item>
+    </plurals>
+    <plurals name="viz_v_cheio_perto">
+        <item quantity="one">%1$d neighbor very close also uses channel %2$d. Channel %3$d is much clearer.</item>
+        <item quantity="other">%1$d neighbors very close also use channel %2$d. Channel %3$d is much clearer.</item>
+    </plurals>
+    <plurals name="viz_v_cheio_longe">
+        <item quantity="one">%1$d neighbor also uses channel %2$d. Channel %3$d is much clearer.</item>
+        <item quantity="other">%1$d neighbors also use channel %2$d. Channel %3$d is much clearer.</item>
+    </plurals>
+    <plurals name="viz_v_ocupado_frase">
+        <item quantity="one">%1$d neighbor very close also uses channel %2$d, but the other channels aren\'t any clearer, so changing won\'t help.</item>
+        <item quantity="other">%1$d neighbors very close also use channel %2$d, but the other channels aren\'t any clearer, so changing won\'t help.</item>
+    </plurals>
+    <string name="viz_antes_depois_linha">Before: channel %1$d with %2$d sharing it. Now: channel %3$d with %4$d.</string>
+    <string name="viz_verificado_agora">Checked just now</string>
+    <string name="viz_verificado_seg">Checked %1$d s ago</string>
+    <string name="viz_verificado_min">Checked %1$d min ago</string>
+    <!-- Histórico de velocidade -->
+    <string name="hist_link">History (%d)</string>
+    <string name="hist_titulo">Speed test history</string>
+    <string name="hist_media">Average download %1$s Mbps · best %2$s Mbps</string>
+    <string name="hist_rodape">In Mbps · saved only on this phone</string>
+    <string name="hist_apagar">Clear history</string>
+    <string name="hist_apagar_mesmo">Tap again to clear</string>
+    <!-- Bipe no radar -->
+    <string name="bipe_titulo">Find the signal by sound</string>
+    <string name="bipe_frase">Walk around with the phone. The faster the beep, the stronger the signal.</string>
+    <string name="bipe_ligado">Beeping. Faster means a stronger signal. Turn up the media volume if you can\'t hear it.</string>
+    <!-- Widget -->
+    <string name="widget_descricao">Your Wi‑Fi signal and its rating. Tap to open Signalo.</string>
+    <string name="widget_sem_wifi">No Wi‑Fi</string>
+    <string name="widget_hora">↻ %s</string>
+
+    <!-- Rooms -->
+    <string name="aba_comodos">Rooms</string>
+    <string name="com_titulo">Your rooms</string>
+    <string name="com_frase">Walk to each room of your home and save the spot. You\'ll see where your Wi‑Fi is strongest and where it\'s weakest.</string>
+    <string name="com_aqui">Right here</string>
+    <string name="com_salvar">Save this spot</string>
+    <string name="com_dica">Stand still for about 5 seconds before saving. Saving again with the same name replaces the old reading. Up to %d spots.</string>
+    <string name="com_cheio">You\'ve saved %d spots. Delete one to save another.</string>
+    <string name="com_lista">Best to worst</string>
+    <string name="com_rodape">Distance is estimated from the signal. The app can\'t tell direction, so where the dots sit around the router means nothing. Saved only on this phone.</string>
+    <string name="com_apagar">Delete</string>
+    <string name="com_apagar_titulo">Delete \"%s\"?</string>
+    <string name="com_cancelar">Cancel</string>
+    <string name="com_ok">Save</string>
+    <string name="com_nome_titulo">Which spot is this?</string>
+    <string name="com_nome_exemplo">e.g. Back bedroom</string>
+    <string name="com_sugestoes">Living room|Bedroom|Kitchen|Office|Bathroom|Balcony</string>
+</resources>

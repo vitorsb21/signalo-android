@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="conectado">Conectado ao Wi‑Fi</string>
+    <string name="sem_wifi">Sem Wi‑Fi</string>
+    <string name="sem_wifi_frase">Este celular não está conectado a uma rede Wi‑Fi.</string>
+
+    <string name="q1">Excelente</string>
+    <string name="q1_frase">Sinal forte. Dá pra fazer tudo: vídeo em 4K, chamada de vídeo e jogos.</string>
+    <string name="q2">Bom</string>
+    <string name="q2_frase">Sinal bom. Vídeos e chamadas funcionam sem travar.</string>
+    <string name="q3">Razoável</string>
+    <string name="q3_frase">Dá pra quase tudo, mas o sinal já começa a cair.</string>
+    <string name="q4">Fraco</string>
+    <string name="q4_frase">Chamadas de vídeo podem travar. Chegue mais perto do modem.</string>
+    <string name="q5">Muito fraco</string>
+    <string name="q5_frase">Você está quase fora do alcance do modem.</string>
+
+    <string name="c_velocidade">Velocidade com o modem</string>
+    <string name="c_velocidade_frase">A velocidade entre o celular e o modem neste momento</string>
+    <string name="c_tipo">Tipo de Wi‑Fi</string>
+    <string name="ger_antigo">Antigo</string>
+    <string name="ger_nao_informado">O celular não informa</string>
+    <string name="c_banda">Banda</string>
+    <string name="banda_longe">Chega mais longe, mas é mais lenta</string>
+    <string name="banda_rapida">Mais rápida, mas chega menos longe</string>
+    <string name="c_canal">Canal</string>
+    <string name="c_canal_frase">A \"faixa\" que o seu modem está usando</string>
+
+    <string name="grafico">Sinal · últimos 5 minutos</string>
+    <string name="f_perfeito">perfeito</string>
+    <string name="f_excelente">excelente</string>
+    <string name="f_bom">bom</string>
+    <string name="f_fraco">fraco</string>
+    <string name="f_ruim">ruim</string>
+
+    <string name="conexao">Conexão</string>
+    <string name="ping_modem">Resposta do modem</string>
+    <string name="ping_internet">Resposta da internet</string>
+    <string name="modem_nao_achado">Modem não encontrado</string>
+    <string name="celular_modem">Celular ↔ modem (%1$s)</string>
+    <string name="celular_internet">Celular ↔ internet</string>
+    <string name="perda_oscilacao">Perda: %1$d%%\nOscilação: %2$s</string>
+    <string name="pm1">Na hora</string>
+    <string name="pm2">Rápido</string>
+    <string name="pm3">Lento</string>
+    <string name="pm4">Muito lento</string>
+    <string name="pm0">Sem resposta</string>
+    <string name="pi1">Rápida</string>
+    <string name="pi2">Boa</string>
+    <string name="pi3">Lenta</string>
+    <string name="pi4">Travando</string>
+    <string name="pi0">Sem internet</string>
+
+    <string name="vel_titulo">Velocidade da internet</string>
+    <string name="vel_testar">Testar</string>
+    <string name="vel_testando">Testando…</string>
+    <string name="vel_de_novo">Testar de novo</string>
+    <string name="vel_parado">Leva uns 15 segundos. Quanto mais rápida a internet, mais dados o teste usa.</string>
+    <string name="vel_baixando">Medindo o download…</string>
+    <string name="vel_enviando">Medindo o upload…</string>
+    <string name="v1">Muito rápida. Dá pra ver vários vídeos em 4K e baixar arquivos grandes ao mesmo tempo.</string>
+    <string name="v2">Rápida. Dá vídeo em 4K e chamadas pra casa toda.</string>
+    <string name="v3">Boa. Vídeo em HD e chamadas funcionam bem.</string>
+    <string name="v4">Básica. Dá um vídeo em HD por vez, e as chamadas podem falhar.</string>
+    <string name="v5">Lenta. Até chamada de vídeo vai travar.</string>
+    <string name="erro_wifi">Conecte ao Wi‑Fi pra fazer o teste.</string>
+    <string name="erro_servidor">Não foi possível conectar ao servidor do teste. Confira a internet e tente de novo.</string>
+
+    <!-- Abas e Alcance -->
+    <string name="aba_ao_vivo">Ao vivo</string>
+    <string name="aba_alcance">Alcance</string>
+    <string name="voce_esta">Você está a cerca de</string>
+    <string name="do_modem">do modem (em linha reta). Cada parede faz parecer mais longe do que é.</string>
+    <string name="metros">Metros</string>
+    <string name="pes">Pés</string>
+    <string name="alcance_titulo">Alcance do modem</string>
+    <string name="z1">Excelente</string>
+    <string name="z2">Bom</string>
+    <string name="z3">Fraco</string>
+    <string name="z4">Limite</string>
+    <string name="ate">até %1$s</string>
+    <string name="r1">Você está na área de sinal forte. O sinal bom vai até cerca de %1$s do modem.</string>
+    <string name="r2">Você está bem dentro do alcance. O sinal bom vai até cerca de %1$s do modem.</string>
+    <string name="r3">Você está chegando perto do limite. Depois de %1$s do modem, a internet começa a ficar lenta.</string>
+    <string name="r4">Você está quase no limite do alcance. Chegue mais perto do modem ou use um repetidor (ou mesh) pra melhorar.</string>
+    <string name="dica_24">Em 2.4 GHz, o sinal bom deste modem chegaria a cerca de %1$s, mas a internet ficaria mais lenta.</string>
+    <string name="calibrado">Calibrado pra esta rede ✓</string>
+    <string name="quer_precisao">Quer uma distância mais precisa?</string>
+    <string name="calibrar_frase">Fique a mais ou menos %1$s do modem e toque no botão. Assim o Signalo aprende a força do seu modem.</string>
+    <string name="botao_calibrar">Estou perto do modem</string>
+    <string name="zerar">Desfazer</string>
+    <string name="voce_marca">Você</string>
+    <string name="aviso_perto">O sinal está forte demais: parece que o celular está quase encostado no modem. Afaste até mais ou menos %1$s e toque de novo.</string>
+    <!-- Privacidade, nome da rede e café -->
+    <string name="priv_titulo">Sua privacidade</string>
+    <string name="priv_sub">O Signalo funciona todo dentro do seu celular.</string>
+    <string name="priv_local_t">Por que pedir a Localização?</string>
+    <string name="priv_local">O Android só mostra o nome da sua rede Wi‑Fi, e as redes em volta, pra apps que têm essa permissão. O Signalo só conta as redes dos vizinhos: não mostra nem guarda o nome delas. Ele nunca vê nem guarda onde você está. Se você não permitir, o resto do app funciona normalmente.</string>
+    <string name="priv_dist_t">Como a distância é calculada</string>
+    <string name="priv_dist">A distância até o modem e o alcance dele são calculados só pela força do sinal do Wi‑Fi. O GPS não é usado.</string>
+    <string name="priv_dados_t">Seus dados ficam aqui</string>
+    <string name="priv_dados">As medições e os ajustes ficam guardados só neste celular. Não tem conta, não tem rastreamento e nada é enviado pra fora.</string>
+    <string name="priv_net_t">Quando o app usa a internet</string>
+    <string name="priv_net">Só num teste rápido com o 1.1.1.1, pra medir o tempo de resposta, e no teste de velocidade, que só roda quando você toca no botão.</string>
+    <string name="continuar">Continuar</string>
+    <string name="privacidade">Privacidade</string>
+    <string name="dica_permissao">Pra mostrar o nome da rede, permita a Localização exata em Configurações › Apps › Signalo › Permissões. Toque aqui.</string>
+    <string name="dica_local_desligada">Pra mostrar o nome da rede, ligue a Localização do celular.</string>
+    <string name="cafe">Gostou do Signalo? Me paga um café ☕</string>
+    <string name="rede_titulo">Rede Wi‑Fi</string>
+    <string name="rede_oculta">Nome escondido pelo Android</string>
+    <!-- Canais vizinhos -->
+    <string name="aba_vizinhos">Vizinhos</string>
+    <string name="viz_titulo">Canais vizinhos</string>
+    <plurals name="viz_sub">
+        <item quantity="one">Rede de %1$s · %2$d rede em volta</item>
+        <item quantity="other">Rede de %1$s · %2$d redes em volta</item>
+    </plurals>
+    <string name="viz_sem_permissao">Pra ver as redes em volta, o Android pede a Localização exata. O Signalo só conta as redes: não mostra nem guarda o nome delas.</string>
+    <string name="viz_local_desligada">Ligue a Localização do celular pra procurar as redes em volta.</string>
+    <string name="viz_permitir">Permitir</string>
+    <string name="viz_ligar_local">Ligar a Localização</string>
+    <string name="viz_perto">bem perto</string>
+    <string name="viz_medio">médio</string>
+    <string name="viz_longe">longe</string>
+    <string name="viz_sua_rede">Sua rede</string>
+    <plurals name="viz_no_seu">
+        <item quantity="one">no seu canal (%d)</item>
+        <item quantity="other">no seu canal (%d)</item>
+    </plurals>
+    <plurals name="viz_outro">
+        <item quantity="one">outro canal (%d)</item>
+        <item quantity="other">outros canais (%d)</item>
+    </plurals>
+    <string name="viz_toque">Toque numa bolinha pra ver o canal dela.</string>
+    <string name="viz_detalhe">Rede vizinha · canal %1$d · %2$d dBm · %3$s. %4$s</string>
+    <string name="viz_divide">Ela divide o canal com a sua rede.</string>
+    <string name="viz_nao_divide">Ela está em outro canal, então não atrapalha.</string>
+    <string name="viz_antes_depois">Antes e depois</string>
+    <plurals name="viz_antes">
+        <item quantity="one">Antes: canal %1$d, com %2$d vizinho dividindo</item>
+        <item quantity="other">Antes: canal %1$d, com %2$d vizinhos dividindo</item>
+    </plurals>
+    <plurals name="viz_agora">
+        <item quantity="one">Agora: canal %1$d, com %2$d vizinho dividindo</item>
+        <item quantity="other">Agora: canal %1$d, com %2$d vizinhos dividindo</item>
+    </plurals>
+    <string name="viz_livre">Seu canal está livre</string>
+    <string name="viz_livre_frase">Nenhuma rede por perto usa o canal %1$d.</string>
+    <plurals name="viz_perto_titulo">
+        <item quantity="one">%d vizinho bem perto no seu canal</item>
+        <item quantity="other">%d vizinhos bem perto no seu canal</item>
+    </plurals>
+    <string name="viz_perto_frase">Eles disputam o ar com o seu modem e podem deixar a internet mais lenta.</string>
+    <plurals name="viz_longe_titulo">
+        <item quantity="one">%d rede divide o seu canal</item>
+        <item quantity="other">%d redes dividem o seu canal</item>
+    </plurals>
+    <string name="viz_sugere">O canal %1$d está bem mais livre.</string>
+    <string name="viz_sem_melhor">Os outros canais não estão melhores, então pode deixar como está.</string>
+    <string name="viz_por_canal">Por canal</string>
+    <plurals name="viz_redes">
+        <item quantity="one">%d rede</item>
+        <item quantity="other">%d redes</item>
+    </plurals>
+    <string name="viz_mais_livre">mais livre</string>
+    <string name="viz_o_seu">o seu</string>
+    <string name="vazio">" "</string>
+    <string name="viz_como_mudar">Como mudo o canal?</string>
+    <string name="viz_procurar">Procurar de novo</string>
+    <string name="viz_procurando">Procurando redes em volta…</string>
+    <string name="viz_esperar">O Android limita quantas vezes dá pra procurar. Espere um pouquinho e tente de novo.</string>
+    <string name="viz_agora">Última busca: agora mesmo</string>
+    <string name="viz_ha_seg">Última busca: há %1$d s</string>
+    <string name="viz_ha_min">Última busca: há %1$d min</string>
+    <string name="viz_como_titulo">Como trocar o canal do modem</string>
+    <string name="viz_passo1">1. Abra a página do modem (botão aqui embaixo). Ela pede o usuário e a senha que vêm na etiqueta embaixo do aparelho.</string>
+    <string name="viz_passo2">2. Procure a parte de Wi‑Fi (às vezes chamada de Rede sem fio ou Wireless).</string>
+    <string name="viz_passo3">3. Troque o Canal de Automático pro %1$d e salve.</string>
+    <string name="viz_passo3_livre">3. Troque o Canal de Automático pro mais livre e salve.</string>
+    <string name="viz_passo4">4. O Wi‑Fi cai por alguns segundos. Depois volte aqui e toque em Procurar de novo pra ver o antes e depois.</string>
+    <string name="viz_abrir_modem">Abrir página do modem</string>
+    <string name="viz_fechar">Fechar</string>
+    <plurals name="viz_longe_frase">
+        <item quantity="one">Mas ela está longe, então quase não atrapalha.</item>
+        <item quantity="other">Mas elas estão longe, então quase não atrapalham.</item>
+    </plurals>
+    <string name="viz_redes_0">nenhuma rede</string>
+    <string name="viz_sub_0">Rede de %1$s · nenhuma rede em volta</string>
+    <string name="viz_antes_0">Antes: canal %1$d, sem vizinhos dividindo</string>
+    <string name="viz_agora_0">Agora: canal %1$d, sem vizinhos dividindo</string>
+    <string name="viz_o_que_e">O que é isso?</string>
+    <string name="viz_exp_titulo">O que são canais vizinhos?</string>
+    <string name="viz_exp1_t">Seu Wi‑Fi usa uma faixa</string>
+    <string name="viz_exp1">O modem conversa com o seu celular pelo ar, numa espécie de faixa chamada canal.</string>
+    <string name="viz_exp2_t">Os vizinhos também usam faixas</string>
+    <string name="viz_exp2">Quando vários modems usam a mesma faixa, é como muita gente falando ao mesmo tempo na mesma sala: cada um tem que esperar a vez, e a internet fica mais lenta.</string>
+    <string name="viz_exp3_t">O que as bolinhas mostram</string>
+    <string name="viz_exp3">Cada bolinha é uma rede aqui perto. As vermelhas estão na mesma faixa que a sua. Quanto mais perto do meio, mais forte o sinal desse vizinho, e mais ele atrapalha.</string>
+    <string name="viz_exp4_t">O que você pode fazer</string>
+    <string name="viz_exp4">Se a sua faixa estiver cheia, o Signalo mostra uma mais livre e ensina a trocar no modem. Ele nunca muda nada sozinho.</string>
+    <string name="viz_exp5_t">A privacidade dos vizinhos</string>
+    <string name="viz_exp5">O Signalo só conta as redes em volta. Ele não mostra nem guarda o nome delas.</string>
+    <string name="viz_entendi">Entendi</string>
+    <plurals name="viz_sub2">
+        <item quantity="one">%d rede em volta</item>
+        <item quantity="other">%d redes em volta</item>
+    </plurals>
+    <string name="viz_sub2_0">Nenhuma rede em volta</string>
+    <string name="viz_v_livre">Seu canal é só seu</string>
+    <string name="viz_v_ok">Está tudo bem</string>
+    <string name="viz_v_cheio">Seu canal está lotado</string>
+    <string name="viz_v_ocupado">Seu canal está movimentado</string>
+    <plurals name="viz_v_ok_frase">
+        <item quantity="one">%1$d vizinho também usa o canal %2$d, mas ele está longe. Não precisa mudar nada.</item>
+        <item quantity="other">%1$d vizinhos também usam o canal %2$d, mas eles estão longe. Não precisa mudar nada.</item>
+    </plurals>
+    <plurals name="viz_v_cheio_perto">
+        <item quantity="one">%1$d vizinho bem perto também usa o canal %2$d. O canal %3$d está bem mais livre.</item>
+        <item quantity="other">%1$d vizinhos bem perto também usam o canal %2$d. O canal %3$d está bem mais livre.</item>
+    </plurals>
+    <plurals name="viz_v_cheio_longe">
+        <item quantity="one">%1$d vizinho também usa o canal %2$d. O canal %3$d está bem mais livre.</item>
+        <item quantity="other">%1$d vizinhos também usam o canal %2$d. O canal %3$d está bem mais livre.</item>
+    </plurals>
+    <plurals name="viz_v_ocupado_frase">
+        <item quantity="one">%1$d vizinho bem perto também usa o canal %2$d, mas os outros canais não estão melhores, então trocar não ajuda.</item>
+        <item quantity="other">%1$d vizinhos bem perto também usam o canal %2$d, mas os outros canais não estão melhores, então trocar não ajuda.</item>
+    </plurals>
+    <string name="viz_antes_depois_linha">Antes: canal %1$d com %2$d dividindo. Agora: canal %3$d com %4$d.</string>
+    <string name="viz_verificado_agora">Verificado agora</string>
+    <string name="viz_verificado_seg">Verificado há %1$d s</string>
+    <string name="viz_verificado_min">Verificado há %1$d min</string>
+    <!-- Histórico de velocidade -->
+    <string name="hist_link">Histórico (%d)</string>
+    <string name="hist_titulo">Testes anteriores</string>
+    <string name="hist_media">Download médio de %1$s Mbps · o melhor deu %2$s Mbps</string>
+    <string name="hist_rodape">Em Mbps · fica guardado só neste celular</string>
+    <string name="hist_apagar">Apagar tudo</string>
+    <string name="hist_apagar_mesmo">Toque de novo pra apagar</string>
+    <!-- Bipe no radar -->
+    <string name="bipe_titulo">Procurar o sinal pelo som</string>
+    <string name="bipe_frase">Ande pela casa com o celular. Quanto mais rápido o bipe, mais forte o sinal.</string>
+    <string name="bipe_ligado">Bipando. Mais rápido quer dizer sinal mais forte. Se não ouvir, aumente o volume de mídia.</string>
+    <!-- Widget -->
+    <string name="widget_descricao">A força do seu Wi‑Fi e a nota. Toque pra abrir o Signalo.</string>
+    <string name="widget_sem_wifi">Sem Wi‑Fi</string>
+    <string name="widget_hora">↻ %s</string>
+
+    <!-- Cômodos -->
+    <string name="aba_comodos">Cômodos</string>
+    <string name="com_titulo">Seus cômodos</string>
+    <string name="com_frase">Vá até cada cômodo da casa e salve o lugar. Assim dá pra ver onde o Wi‑Fi pega melhor e onde pega pior.</string>
+    <string name="com_aqui">Aqui agora</string>
+    <string name="com_salvar">Salvar este lugar</string>
+    <string name="com_dica">Espere uns 5 segundos parado antes de salvar. Salvar de novo com o mesmo nome troca a medida antiga. Cabem até %d lugares.</string>
+    <string name="com_cheio">Você já salvou %d lugares. Apague um pra salvar outro.</string>
+    <string name="com_lista">Do melhor pro pior</string>
+    <string name="com_rodape">A distância é estimada pelo sinal. O app não sabe a direção, então a posição dos pontos em volta do modem não quer dizer nada. Fica guardado só neste celular.</string>
+    <string name="com_apagar">Apagar</string>
+    <string name="com_apagar_titulo">Apagar \"%s\"?</string>
+    <string name="com_cancelar">Cancelar</string>
+    <string name="com_ok">Salvar</string>
+    <string name="com_nome_titulo">Que lugar é este?</string>
+    <string name="com_nome_exemplo">Ex.: Quarto do fundo</string>
+    <string name="com_sugestoes">Sala|Quarto|Cozinha|Escritório|Banheiro|Varanda</string>
+</resources>

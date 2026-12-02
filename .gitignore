@@ -1,0 +1,12 @@
+.gradle/
+build/
+app/build/
+local.properties
+*.apk
+.DS_Store
+assinatura/
+Signalo.apk
+.kotlin/
+# prints de trabalho (os do README ficam em docs/)
+/*.png
+cores-comodos/

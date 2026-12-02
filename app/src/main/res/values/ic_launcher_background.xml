@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Azul-marinho do logo do Signalo (o mesmo "noite" do ícone do Mac) -->
+    <color name="ic_launcher_background">#0E1834</color>
+</resources>
